@@ -29,9 +29,9 @@ reference:
 
 SURVIVOR_path: "/global/scratch/users/landen_gozashti/tools/SURVIVOR/Debug/"
 
-longcall_path: "/global/scratch/users/landen_gozashti/tools/longcallD-v0.0.10_x64-linux/"
+#longcall_path: "/global/scratch/users/landen_gozashti/tools/longcallD-v0.0.10_x64-linux/"
 
-miniSV_path: "/global/scratch/users/landen_gozashti/tools/minisv/"
+#miniSV_path: "/global/scratch/users/landen_gozashti/tools/minisv/"
 
 ultra_path: "/global/scratch/users/landen_gozashti/tools/ULTRA/"
 
