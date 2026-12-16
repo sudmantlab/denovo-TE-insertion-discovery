@@ -49,6 +49,4 @@ sniffles:
   mosaic-qc-strand: False
 
 repeatmasker:
-  species: "mouse"
-  engine: "rmblast"
   custom_lib: "/global/scratch/users/landen_gozashti/projects/Sperm_diversity/stacy_pipeline/analysis/20251205_sperm_trial/references/TE_Library/famdb_curated.fa"
